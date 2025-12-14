@@ -1,0 +1,23 @@
+[package]
+name = "ambush"
+description = "Task decomposition and plan mode for AI agents - planning the attack"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords = ["planner", "task", "agent", "ai", "decomposition"]
+categories = ["development-tools", "asynchronous"]
+
+[dependencies]
+warhorn = { version = "0.1", path = "../warhorn" }
+
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+uuid = { version = "1", features = ["v4", "serde"] }
+
+[dev-dependencies]
+tempfile = { workspace = true }
